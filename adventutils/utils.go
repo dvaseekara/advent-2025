@@ -3,6 +3,7 @@ package adventutils
 import (
 	"bufio"
 	"fmt"
+	"math"
 	"os"
 )
 
@@ -24,4 +25,12 @@ func ReadFileLines(fileName string) ([]string, error) {
 	}
 
 	return lines, nil
+}
+
+func numerizeArray(arr [12]int) float64 {
+	sum := float64(0)
+	for i, val := range arr {
+		sum += math.Pow10(11-i) * float64(val)
+	}
+	return sum
 }
