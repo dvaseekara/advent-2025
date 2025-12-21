@@ -12,7 +12,7 @@ func main() {
 	log.SetFlags(0)
 
 	// Solve Day 1
-	solution, err := day1.Solve("testcase")
+	solution, err := day1.Solve("problemcase")
 
 	if err != nil {
 		log.Fatal(err)
